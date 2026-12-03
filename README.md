@@ -46,3 +46,11 @@ To display custom names, change the uppercase strings `name1`, `name2`, and `nam
 Check the polarity and alignment of each LED grid before stacking the layers. Test each register output, the D4 column, and the five layer switches separately while wiring. Continuity checks are especially useful around the solder joints: the damaged register was found during assembly, and the dedicated D4 output lets the cube retain all 25 columns.
 
 Built by **Spandan Choudhury**.
+
+## License
+
+This project is available under the [MIT License](LICENSE).
+
+## Star this project
+
+If you like this project, please consider giving the repository a ⭐ on GitHub.
